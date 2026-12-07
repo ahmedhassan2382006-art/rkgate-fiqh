@@ -3,8 +3,8 @@
  "description": "مكتبة عربية: علوم الفقه وأصوله",
  "generated": "2026-12-07",
  "source": "نصوص عربية بصيغة UTF-8 من archive.org (نسخ OCR لطبعات قبل 1930 في الغالب)، ومجموعة OpenITI (مشروع KITAB)، وويكي مصدر، ومشروع Constitute للدساتير. تجميع: مكتبة أبو، دفعة 7 ديسمبر 2026.",
- "total_books": 2487,
- "total_bytes": 3566118322,
+ "total_books": 2555,
+ "total_bytes": 3632579645,
  "layout": "مستويين: مجلد لكل حرف لاتيني (a-z) فيه الكتب اللي اسم ملفها اللاتيني يبدأ بالحرف ده بعد شيل البادئة al-. الكتب اللي اسمها مش لاتيني تتجمع في مجلد _. اسم الملف: slug لاتيني من العنوان + رقم الكتاب الفريد (5 أرقام) يمنع أي تصادم. العنوان والمؤلف بالعربي كاملين في index.json.",
  "quality_note": "مؤشر جودة القراءة (0-1) مقتبس من فحص OCR في المصدر؛ كل الكتب التي لها مؤشر أقل من 0.5. الكتب بدون مؤشر نصوص كاملة من OpenITI أو ويكي مصدر أو نصوص رسمية.",
  "books_with_quality_index": 455,
@@ -12,8 +12,8 @@
  "sections": [
   {
    "name": "_",
-   "books": 428,
-   "bytes": 444249742,
+   "books": 445,
+   "bytes": 452561996,
    "files": [
     {
      "title": "0 10",
@@ -170,6 +170,30 @@
      "section": "علوم الفقه",
      "collection": "library-part3",
      "path": "_/005343-ktab-alfqh-ala-almdhahb-alarbaa-22077.txt"
+    },
+    {
+     "title": "01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 625097,
+     "bytes": 1089224,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-34453.txt"
+    },
+    {
+     "title": "01 المحرر في الفقه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 665351,
+     "bytes": 1144639,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-almhrr-fy-alfqh-34211.txt"
     },
     {
      "title": "018810_المدخل_الى_مذهب_الامام_أحمد_بن_حنبل",
@@ -350,6 +374,54 @@
      "section": "علوم الفقه",
      "collection": "library-part3",
      "path": "_/019564-aswl-alfqh-21962.txt"
+    },
+    {
+     "title": "01الهداية شرح بداية المبتدي ت سائد بكداش",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 517913,
+     "bytes": 905110,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01alhdaya-shrh-bdaya-almbtdy-t-sad-bkdash-34451.txt"
+    },
+    {
+     "title": "02 87019",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 612105,
+     "bytes": 1076734,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-87019-34329.txt"
+    },
+    {
+     "title": "02 المحرر في الفقه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 581157,
+     "bytes": 1000671,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-almhrr-fy-alfqh-35508.txt"
+    },
+    {
+     "title": "02 فقه العبادات",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 43456,
+     "bytes": 75334,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-fqh-alabadat-36758.txt"
     },
     {
      "title": "020024_العقوبات_الاسلامية_وعقدة_التناقض_بينها_وبين_ما_يسمى_بطبيعة",
@@ -628,6 +700,18 @@
      "path": "_/028720-aljz-althalth-alhada-ashr-mn-almjmwa-shrh-almhdhb-22105.txt"
     },
     {
+     "title": "03 فقه الأحوال الشخصية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 27254,
+     "bytes": 46271,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/03-fqh-alahwal-alshkhsya-38038.txt"
+    },
+    {
      "title": "031778 - الختان",
      "author": "جاد الحق، جاد الحق على",
      "year": "1900",
@@ -688,6 +772,30 @@
      "path": "_/033447-ktab-atmam-aldraya-lqra-alnqaya-22109.txt"
     },
     {
+     "title": "03أسهل المسالك الزكاة والصيام والحج",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 6493,
+     "bytes": 9473,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/03ashl-almsalk-alzkaa-walsyam-walhj-38039.txt"
+    },
+    {
+     "title": "04 فقه المعاملات",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 12914,
+     "bytes": 22007,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/04-fqh-almaamlat-39328.txt"
+    },
+    {
      "title": "046936_الجزء_الاول_الثانى_من_مناقب_الامام_الاعظم_ابى_حنيفة",
      "author": "البزازي، محمد بن محمد",
      "year": "1321",
@@ -722,6 +830,54 @@
      "section": "علوم الفقه",
      "collection": "library-part3",
      "path": "_/049217-ftawa-abn-alslah-fa-altfsyr-walhdyth-walaswl-walaqad-21966.txt"
+    },
+    {
+     "title": "04أسهل المسالك الذبائح والجهاد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 4053,
+     "bytes": 5827,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/04ashl-almsalk-aldhbah-waljhad-39329.txt"
+    },
+    {
+     "title": "05 114616",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2877,
+     "bytes": 3588,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/05-114616-38264.txt"
+    },
+    {
+     "title": "05 الفقه على المذاهب الاربعة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 914860,
+     "bytes": 1611894,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/05-alfqh-ala-almdhahb-alarbaa-40608.txt"
+    },
+    {
+     "title": "05 فقه القضاء والجنايات والسير",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 12806,
+     "bytes": 21692,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/05-fqh-alqda-waljnayat-walsyr-40607.txt"
     },
     {
      "title": "050997_كتاب_بغية_السالكين_وكفاية_السائرين",
@@ -880,6 +1036,30 @@
      "path": "_/057685-rsala-khlaf-alama-fa-alabadat-wmdhhb-ahl-alsna-waljma-22121.txt"
     },
     {
+     "title": "05أسهل المسالك النكاح",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 10115,
+     "bytes": 14964,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/05ashl-almsalk-alnkah-40609.txt"
+    },
+    {
+     "title": "06",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 659159,
+     "bytes": 1137558,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/06-39568.txt"
+    },
+    {
      "title": "062259 - كتاب احكام الوقف",
      "author": "هلال الرأي",
      "year": "1355",
@@ -1034,6 +1214,18 @@
      "section": "علوم الفقه",
      "collection": "library-part3",
      "path": "_/067052-majm-fqh-abn-hzm-alzahra-22034.txt"
+    },
+    {
+     "title": "06أسهل المسالك البيوع",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 10079,
+     "bytes": 14885,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/06ashl-almsalk-albywa-40610.txt"
     },
     {
      "title": "070227_الجزء_الثالث_الثلاثون_من_كتاب_المبسوط",
@@ -4972,6 +5164,18 @@
      "path": "_/32-kshw-18951.txt"
     },
     {
+     "title": "٣٧-بذل المرام فى فضل الجماعة للعلامة البيطار",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 75861,
+     "bytes": 132383,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/37-bdhl-almram-fa-fdl-aljmaaa-llalama-albytar-38040.txt"
+    },
+    {
      "title": "4",
      "author": "",
      "year": "",
@@ -5155,8 +5359,8 @@
   },
   {
    "name": "a",
-   "books": 212,
-   "bytes": 232857156,
+   "books": 215,
+   "bytes": 237335158,
    "files": [
     {
      "title": "ا ۰% 8 لم",
@@ -5517,6 +5721,18 @@
      "section": "علوم الفقه",
      "collection": "islamic-delta-part2",
      "path": "a/abd-alwhab-bn-aly-bn-nsr-althalby-almalky-abw-mhmd-20142.txt"
+    },
+    {
+     "title": "أبحاث هيئة كبار العلماء",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 784634,
+     "bytes": 1376099,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/abhath-hya-kbar-alalma-35356.txt"
     },
     {
      "title": "ابن السراج",
@@ -6791,6 +7007,18 @@
      "path": "a/alathar-30665.txt"
     },
     {
+     "title": "📚 البناية في شرح الهداية - العلامة أبو محمد محمود بن أحمد بن موسى بن أحمد بن حسي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1501980,
+     "bytes": 2632624,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/albnaya-fy-shrh-alhdaya-alalama-abw-mhmd-mhmwd-bn-ahmd-bn-mw-34450.txt"
+    },
+    {
      "title": "alibat al-alabah f al-iilt al-fiqhyah",
      "author": "Nasaf, Umar ibn Muammad, 1068 -1142",
      "year": "1893",
@@ -7451,6 +7679,18 @@
      "path": "a/aswl-alfqh-labn-mflh-aswl-alfqh-13123.txt"
     },
     {
+     "title": "أصول الفقه (زهير)",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 264072,
+     "bytes": 469279,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/aswl-alfqh-zhyr-34349.txt"
+    },
+    {
      "title": "أصول الجصاص",
      "author": "",
      "year": "",
@@ -7706,8 +7946,8 @@
   },
   {
    "name": "b",
-   "books": 36,
-   "bytes": 62560842,
+   "books": 38,
+   "bytes": 66320443,
    "files": [
     {
      "title": "البهجة في شرح التحفة",
@@ -7830,6 +8070,18 @@
      "path": "b/bdaa-alslk-1-2-m-bdaa-alslk-10912.txt"
     },
     {
+     "title": "بدائع الصنائع في ترتيب الشرائع - الكاساني الحنفي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1195318,
+     "bytes": 2128093,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "b/bdaa-alsnaa-fy-trtyb-alshraa-alkasany-alhnfy-35592.txt"
+    },
+    {
      "title": "بدالقع الزقورفى وقالع الرهور",
      "author": "ابن اياس (ت 930هـ)",
      "year": "",
@@ -7900,6 +8152,18 @@
      "section": "علوم الفقه",
      "collection": "archive-ar-pd-part2",
      "path": "b/bhar-alanwar-10125.txt"
+    },
+    {
+     "title": "بحوث مقارنة في الفقه الإسلامي وأصوله",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 914478,
+     "bytes": 1631508,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "b/bhwth-mqarna-fy-alfqh-alislamy-waswlh-34505.txt"
     },
     {
      "title": "کک‎ Bibliotheca Alexandrina",
@@ -8164,8 +8428,8 @@
   },
   {
    "name": "d",
-   "books": 56,
-   "bytes": 50179753,
+   "books": 57,
+   "bytes": 50648993,
    "files": [
     {
      "title": "الد السادس عشر الجوء السابع والتامن",
@@ -8816,6 +9080,18 @@
      "path": "d/drws-qanwn-thqyq-aljnayat-10192.txt"
     },
     {
+     "title": "دروس وفتاوى الحج صالح فوزان",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 265318,
+     "bytes": 469240,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/drws-wftawa-alhj-salh-fwzan-36755.txt"
+    },
+    {
      "title": "Durar al ḥukkām fī sharḥ Ghurar al aḥkām",
      "author": "Hüsrev, Molla, -1480, author",
      "year": "1669",
@@ -9066,8 +9342,8 @@
   },
   {
    "name": "f",
-   "books": 80,
-   "bytes": 101802566,
+   "books": 93,
+   "bytes": 119600606,
    "files": [
     {
      "title": "الف",
@@ -9140,6 +9416,54 @@
      "section": "علوم الفقه",
      "collection": "openiti-rest-part1",
      "path": "f/al-fkhry-fy-aladab-alsltanya-10854.txt"
+    },
+    {
+     "title": "الفكر السامي في تاريخ الفقه الإسلامي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 235271,
+     "bytes": 410510,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/al-fkr-alsamy-fy-tarykh-alfqh-alislamy-38266.txt"
+    },
+    {
+     "title": "الفكر السامي في تاريخ الفقه الإسلامي الثعالبي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 743007,
+     "bytes": 1288711,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/al-fkr-alsamy-fy-tarykh-alfqh-alislamy-althaalby-35596.txt"
+    },
+    {
+     "title": "الفقه المالكي الميسر",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 413700,
+     "bytes": 728774,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/al-fqh-almalky-almysr-35593.txt"
+    },
+    {
+     "title": "الفقه المالكي و أدلته",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 671979,
+     "bytes": 1168746,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/al-fqh-almalky-w-adlth-39567.txt"
     },
     {
      "title": "الفقه الطبي",
@@ -9286,6 +9610,18 @@
      "path": "f/al-ftawa-alaalmkyrya-09944.txt"
     },
     {
+     "title": "الفتاوى العالمكيرية - المعروفة بالفتاوى الهندية - الفتاوى البزازية - فتاوى قاضيخ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2267929,
+     "bytes": 4030293,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/al-ftawa-alaalmkyrya-almarwfa-balftawa-alhndya-alftawa-albza-36973.txt"
+    },
+    {
      "title": "الفتاوى العالمكيرية فى الفروع الحنفية",
      "author": "نظام",
      "year": "1832",
@@ -9344,6 +9680,18 @@
      "section": "علوم الفقه",
      "collection": "archive-ar-pd-part2",
      "path": "f/al-ftawa-alghyaya-09949.txt"
+    },
+    {
+     "title": "الفتاوى الهندية النعروفة بالفتاوى العلمكيرية في مذهب الإمام أي حنيفة طبعة الامير",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2278894,
+     "bytes": 4054070,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/al-ftawa-alhndya-alnarwfa-balftawa-alalmkyrya-fy-mdhhb-alima-38036.txt"
     },
     {
      "title": "الفتاوى الهندية في مذهب الإمام الأعظم أبي حنيفة النعمان الفتاوى الهندية",
@@ -9790,6 +10138,18 @@
      "path": "f/ftawa-ama-almslmyn-bqta-lsan-almbtdayn-10269.txt"
     },
     {
+     "title": "فتاوى اسلامية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 661446,
+     "bytes": 1167300,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/ftawa-aslamya-39326.txt"
+    },
+    {
      "title": "فتاوى كبار الكتاب والادباء فى 1، مستقبل اللغة العربي قفه",
      "author": "ادارة الهلال",
      "year": "1923",
@@ -9812,6 +10172,54 @@
      "section": "علوم الفقه",
      "collection": "archive-ar-pd-part2",
      "path": "f/ftawa-kbar-alktab-waladba-fa-1-mstqbl-allgha-alarbya-2-10279.txt"
+    },
+    {
+     "title": "فتاوى كبار علماء الأزهر 1- حول الاضرحة والقبور والموالد والنذور 2- في الشيعة 4- ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 78010,
+     "bytes": 137629,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/ftawa-kbar-alma-alazhr-1-hwl-aladrha-walqbwr-walmwald-walndh-40604.txt"
+    },
+    {
+     "title": "فتاوى نورٌ على الدرب [ الجزء الأول ] [ كتاب العقيدة ] [ القسم الرابع ] ابن باز ر",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 341739,
+     "bytes": 603949,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/ftawa-nwr-ala-aldrb-aljz-alawl-ktab-alaqyda-alqsm-alraba-abn-37067.txt"
+    },
+    {
+     "title": "فتاوى نورٌ على الدرب [ الجزء الأول ] [ كتاب العقيدة ] [ القسم الثالث ] ابن باز ر",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 411596,
+     "bytes": 730424,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/ftawa-nwr-ala-aldrb-aljz-alawl-ktab-alaqyda-alqsm-althalth-a-37066.txt"
+    },
+    {
+     "title": "فتاوى نورٌ على الدرب [ الجزء الأول ] [ كتاب العقيدة ] [ القسم الثاني ] ابن باز ر",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 420582,
+     "bytes": 741019,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/ftawa-nwr-ala-aldrb-aljz-alawl-ktab-alaqyda-alqsm-althany-ab-34641.txt"
     },
     {
      "title": "فتاوى قاضيخان",
@@ -9898,6 +10306,18 @@
      "path": "f/ftawa-qadykhan-ftawa-qadykhan-13190.txt"
     },
     {
+     "title": "فتاوى قاضيخان في مذهب الإمام الأعظم أبي حنيفة النعمان - الفرغاني - العلمية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1239121,
+     "bytes": 2198347,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/ftawa-qadykhan-fy-mdhhb-alimam-alaazm-aby-hnyfa-alnaman-alfr-35357.txt"
+    },
+    {
      "title": "فتح العزيز بشرح الوجيز = الشرح الكبير [وهو شرح لكتاب الوجيز في الفقه الشافعي لأبي حامد الغزالي (المتوفى 505",
      "author": "أبو القاسم الرافعي (ت 623هـ)",
      "year": "",
@@ -9908,6 +10328,18 @@
      "section": "علوم الفقه",
      "collection": "openiti-rest-part5",
      "path": "f/fth-alazyz-bshrh-alwjyz-alshrh-alkbyr-whw-shrh-lktab-alwjyz-13191.txt"
+    },
+    {
+     "title": "فتح البر في الترتيب الفقهي لتمهيد ابن عبد البر - الشيخ محمد بن عبدالرحمان المغرا",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 311893,
+     "bytes": 538268,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/fth-albr-fy-altrtyb-alfqhy-ltmhyd-abn-abd-albr-alshykh-mhmd-39327.txt"
     },
     {
      "title": "فتح المعين بشرح قرة العين فتح المعين",
@@ -10136,8 +10568,8 @@
   },
   {
    "name": "h",
-   "books": 139,
-   "bytes": 350714343,
+   "books": 143,
+   "bytes": 355268016,
    "files": [
     {
      "title": "الحا الرابع عشر اجر ٩‏",
@@ -10186,6 +10618,30 @@
      "section": "علوم الفقه",
      "collection": "archive-ar-pd-part2",
      "path": "h/al-hashya-lmwlyna-mhmd-yaqwb-albnyana-almshhwr-bmwl-lhsama-09925.txt"
+    },
+    {
+     "title": "الحاوي للفتاوى 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 860772,
+     "bytes": 1528416,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/al-hawy-llftawa-01-34410.txt"
+    },
+    {
+     "title": "الحاوي للفتاوى 02",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 771568,
+     "bytes": 1366965,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/al-hawy-llftawa-02-35577.txt"
     },
     {
      "title": "الحاوي للفتاوي في الفقه وعلوم التفسير والحديث والاصول والنحو والاعراب وسائر الفنون الحاوي للفتاوي",
@@ -10402,6 +10858,18 @@
      "section": "علوم الفقه",
      "collection": "openiti-rest-part1",
      "path": "h/al-hq-almbyn-10812.txt"
+    },
+    {
+     "title": "الحقيبة التعليمية - تشجيرات وتدريبات - لمتن جمع الجوامع في علم الأصول للإمام تاج",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 199918,
+     "bytes": 344181,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/al-hqyba-altalymya-tshjyrat-wtdrybat-lmtn-jma-aljwama-fy-alm-36933.txt"
     },
     {
      "title": "الحسبة في الإسلام الحسبة في الإسلام(م)",
@@ -11748,6 +12216,18 @@
      "path": "h/hmyd-alathar-fy-nzm-tnwyr-alabsar-ala-mdhhb-aby-hnyfa-alnama-10182.txt"
     },
     {
+     "title": "حصر المسائل و قصر الدلائل شرح منظومة الخلاف لأبي حفص النسفي الحنفي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 744843,
+     "bytes": 1314111,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/hsr-almsal-w-qsr-aldlal-shrh-mnzwma-alkhlaf-laby-hfs-alnsfy-37070.txt"
+    },
+    {
      "title": "Ḥujjat Allāh al bālighah",
      "author": "['Walī Allāh al-Dihlawī, 1702 or 1703-1762 or 1763, author', 'Nānūtawī,.Muḥammad Aḥsan al-Ṣiddīqī']",
      "year": "1869",
@@ -11811,8 +12291,8 @@
   },
   {
    "name": "i",
-   "books": 37,
-   "bytes": 48706811,
+   "books": 38,
+   "bytes": 49746899,
    "files": [
     {
      "title": "الإبهاج الإبهاج في شرح المنهاج على منهاج الوصول إلى علم الأصول للبيضاوي",
@@ -12187,6 +12667,18 @@
      "path": "i/irshad-alsal-20023.txt"
     },
     {
+     "title": "إتحاف ذوي البصائر بشرح روضة الناظر فى أصول الفقه على مذهب الإمام أحمد بن حنبل",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 590315,
+     "bytes": 1040088,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "i/ithaf-dhwy-albsar-bshrh-rwda-alnazr-fa-aswl-alfqh-ala-mdhhb-34356.txt"
+    },
+    {
      "title": "Itqān wa al aḥkām fī sharḥ Tuḥfat al aḥkām اتقان والاحكام في شرح تحفة الاحكام",
      "author": "Mayyārah, Muḥammad ibn Aḥmad, 1590 or 1591-1661 or 1662 ميارة، محمد بن أحمد",
      "year": "1692",
@@ -12262,8 +12754,8 @@
   },
   {
    "name": "j",
-   "books": 232,
-   "bytes": 420210051,
+   "books": 236,
+   "bytes": 422835687,
    "files": [
     {
      "title": "al Jaʻfarīyah fī bāb af'āl al ṣalāh",
@@ -12300,6 +12792,42 @@
      "section": "علوم الفقه",
      "collection": "islamic-delta-part2",
      "path": "j/al-jama-llshraya-20039.txt"
+    },
+    {
+     "title": "الجداول الفقهية للمسائل الخلافية في كتاب بداية المجتهد ونهاية المقتصد لمحمد بن أ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 849466,
+     "bytes": 1441423,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "j/al-jdawl-alfqhya-llmsal-alkhlafya-fy-ktab-bdaya-almjthd-wnha-34406.txt"
+    },
+    {
+     "title": "الجديد 02 مدمج",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1734,
+     "bytes": 3070,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "j/al-jdyd-02-mdmj-35562.txt"
+    },
+    {
+     "title": "الجديد 04 مدمج",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1853,
+     "bytes": 3299,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "j/al-jdyd-04-mdmj-38233.txt"
     },
     {
      "title": "الجهاد لابن أبي عاصم",
@@ -14798,6 +15326,18 @@
      "path": "j/jawahir-al-fiqh-08251.txt"
     },
     {
+     "title": "جد الممتار علىٰ رد المحتار تأليف الشيخ العلامة الفقيه أحمد رضا خان البريلوي (ت13",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 680541,
+     "bytes": 1177844,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "j/jd-almmtar-ala-rd-almhtar-talyf-alshykh-alalama-alfqyh-ahmd-34449.txt"
+    },
+    {
      "title": "جواب أبي مسعود إبراهيم بن محمد بن عبيد الدمشقي لأبي الحسن الدارقطني عما بين غلط أبي الحسين مسلم بن الحجاج",
      "author": "أبو مسعود الدمشقي (ت 401هـ)",
      "year": "",
@@ -15053,8 +15593,8 @@
   },
   {
    "name": "k",
-   "books": 266,
-   "bytes": 340464347,
+   "books": 269,
+   "bytes": 345438750,
    "files": [
     {
      "title": "الكافي في الفقه",
@@ -15103,6 +15643,18 @@
      "section": "علوم الفقه",
      "collection": "openiti-rest-part1",
      "path": "k/al-kaml-almnyr-fy-ithbat-wlaya-amyr-almmnyn-a-10868.txt"
+    },
+    {
+     "title": "الكاشف عن المحصول في علم الأصول الأصفهاني.",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 803735,
+     "bytes": 1414773,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/al-kashf-an-almhswl-fy-alm-alaswl-alasfhany-38223.txt"
     },
     {
      "title": "الخلاف",
@@ -15823,6 +16375,18 @@
      "section": "علوم الفقه",
      "collection": "openiti-rest-part5",
      "path": "k/knz-alraghbyn-13201.txt"
+    },
+    {
+     "title": "كنز الراغبين",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1281200,
+     "bytes": 2189393,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/knz-alraghbyn-34614.txt"
     },
     {
      "title": "كشف الأسرار شرح أصول البزدوي",
@@ -16843,6 +17407,18 @@
      "section": "علوم الفقه",
      "collection": "islamic-delta-part2",
      "path": "k/ktab-alkhms-20165.txt"
+    },
+    {
+     "title": "كتاب الخمسين في أصول الفقه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 786571,
+     "bytes": 1370237,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-alkhmsyn-fy-aswl-alfqh-38222.txt"
     },
     {
      "title": "كتاب الخصاف فى الحيل",
@@ -18571,8 +19147,8 @@
   },
   {
    "name": "m",
-   "books": 409,
-   "bytes": 863285797,
+   "books": 414,
+   "bytes": 866793866,
    "files": [
     {
      "title": "al Maṣābīh fī al fiqh",
@@ -20459,6 +21035,18 @@
      "path": "m/al-msal-alakbrya-10885.txt"
     },
     {
+     "title": "المسائل الفقهية من كتاب الروايتين والوجهين الجزء الثاني",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 516967,
+     "bytes": 903994,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-msal-alfqhya-mn-ktab-alrwaytyn-walwjhyn-aljz-althany-34480.txt"
+    },
+    {
      "title": "المسائل الجارودية",
      "author": "الشيخ المفيد (ت 413هـ)",
      "year": "",
@@ -20577,6 +21165,18 @@
      "section": "علوم الفقه",
      "collection": "islamic-delta-part2",
      "path": "m/al-msh-ala-alrjlyn-20074.txt"
+    },
+    {
+     "title": "المصنف في الفقه للعلامة الكندي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 440314,
+     "bytes": 772947,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-msnf-fy-alfqh-llalama-alkndy-34483.txt"
     },
     {
      "title": "المسترشد",
@@ -21491,6 +22091,30 @@
      "path": "m/mhadrat-fa-qanwn-alaqwbat-almqarn-10465.txt"
     },
     {
+     "title": "محاضرات في تاريخ الفقه الاسلامي 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 66775,
+     "bytes": 109249,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mhadrat-fy-tarykh-alfqh-alaslamy-01-35443.txt"
+    },
+    {
+     "title": "محاضرات في تاريخ الفقه الاسلامي 02",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 276260,
+     "bytes": 476370,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mhadrat-fy-tarykh-alfqh-alaslamy-02-38068.txt"
+    },
+    {
      "title": "محمد بن أبي الفتح البعلي الحنبلي أبو عبد الله",
      "author": "البعلي",
      "year": "",
@@ -21693,6 +22317,18 @@
      "section": "علوم الفقه",
      "collection": "islamic-delta-part2",
      "path": "m/mjma-alfada-20180.txt"
+    },
+    {
+     "title": "مجمع الزوائد ومنبع الفوائد للإمام الهيثمي الشافعي - ط. دار المنهاج",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 738942,
+     "bytes": 1245509,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjma-alzwad-wmnba-alfwad-llimam-alhythmy-alshafay-t-dar-almn-34452.txt"
     },
     {
      "title": "مجموع الاوامر العالية والانعامات الصادرة فى سنة 1884 افرنكية",
@@ -23486,8 +24122,8 @@
   },
   {
    "name": "n",
-   "books": 48,
-   "bytes": 47861062,
+   "books": 49,
+   "bytes": 49093622,
    "files": [
     {
      "title": "النافع الكبير لمن يطالع الجامع الصغير",
@@ -23898,6 +24534,18 @@
      "path": "n/nsab-alahtsab-m-nsab-alahtsab-11125.txt"
     },
     {
+     "title": "نشر البنود على مراقي السعود طبعة دار الضياء",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 717462,
+     "bytes": 1232560,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "n/nshr-albnwd-ala-mraqy-alsawd-tbaa-dar-aldya-34350.txt"
+    },
+    {
      "title": "نشر المحاسن اليمانية في خصائص اليمن ونسب القحطانية",
      "author": "ابن الديبع الشيباني (ت 944هـ)",
      "year": "",
@@ -24100,8 +24748,8 @@
   },
   {
    "name": "q",
-   "books": 79,
-   "bytes": 53928504,
+   "books": 80,
+   "bytes": 55011342,
    "files": [
     {
      "title": "القاعدة الذهبية لا ضرر ولا ضرار",
@@ -24954,6 +25602,18 @@
      "section": "علوم الفقه",
      "collection": "openiti-rest-part5",
      "path": "q/qwa-alhjaj-fy-amwm-almghfra-llhjaj-qwa-alhjaj-fy-amwm-almghf-13197.txt"
+    },
+    {
+     "title": "قواعد ابن الملقن أو الأشباه والنظائر في قواعد الفقه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 638192,
+     "bytes": 1082838,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "q/qwaad-abn-almlqn-aw-alashbah-walnzar-fy-qwaad-alfqh-35374.txt"
     },
     {
      "title": "قواعد نقل التكليف",
@@ -26022,8 +26682,8 @@
   },
   {
    "name": "s",
-   "books": 140,
-   "bytes": 236538713,
+   "books": 145,
+   "bytes": 242133629,
    "files": [
     {
      "title": "السا موا م",
@@ -26974,6 +27634,18 @@
      "path": "s/shrh-alima-18989.txt"
     },
     {
+     "title": "شرح الجامع الكبير في الفقه الحنفي لأبي بكر الجصاص و لأبي نصر العتابي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 855346,
+     "bytes": 1443174,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shrh-aljama-alkbyr-fy-alfqh-alhnfy-laby-bkr-aljsas-w-laby-ns-34610.txt"
+    },
+    {
      "title": "شرح الخرشي جزء 1",
      "author": "الخرشي، محمد العدوي، علي",
      "year": "1899",
@@ -27058,6 +27730,18 @@
      "path": "s/shrh-allmaa-20130.txt"
     },
     {
+     "title": "شرح المختصر الكبير للإمام الشرقاوي الشافعي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 505031,
+     "bytes": 884242,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shrh-almkhtsr-alkbyr-llimam-alshrqawy-alshafay-39566.txt"
+    },
+    {
      "title": "شرح القانون المدنى",
      "author": "زغلول، أحمد فتحي",
      "year": "1913",
@@ -27128,6 +27812,18 @@
      "section": "علوم الفقه",
      "collection": "archive-ar-pd-part2",
      "path": "s/shrh-alshykh-mhmd-bn-qasm-alghza-almsma-fth-alqry-llama-10242.txt"
+    },
+    {
+     "title": "شرح التفريع لابن الجلاب 1 5 ابي القاسم بن عيسى بن ناجي التنوخي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 514547,
+     "bytes": 885017,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shrh-altfrya-labn-aljlab-1-5-aby-alqasm-bn-aysa-bn-najy-altn-34478.txt"
     },
     {
      "title": "شرح التجريد في فقه الزيدية شرح التجريد",
@@ -27284,6 +27980,18 @@
      "section": "علوم الفقه",
      "collection": "archive-ar-pd-part2",
      "path": "s/shrh-mhmd-nwwa-aljawa-almsma-althmar-alyanaa-fa-a-lh-alm-10255.txt"
+    },
+    {
+     "title": "شرح مختصر الطحاوي في الفقه الحنفي - الجصاص - د. عصمت الله عناية الله - أ.د. سائد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 760109,
+     "bytes": 1324673,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shrh-mkhtsr-althawy-fy-alfqh-alhnfy-aljsas-d-asmt-allh-anaya-34621.txt"
     },
     {
      "title": "شرح مختصر أصول الفقه شرح مختصر أصول الفقه للجراعي",
@@ -27452,6 +28160,18 @@
      "section": "علوم الفقه",
      "collection": "openiti-rest-part1",
      "path": "s/shrh-thfa-alfhwl-10996.txt"
+    },
+    {
+     "title": "شرح طلعة الشمس على الألفية-الإباضية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 604506,
+     "bytes": 1057810,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shrh-tlaa-alshms-ala-alalfya-alibadya-35362.txt"
     },
     {
      "title": "شرح وصية الإمام أبي حنيفة شرح وصية الإمام أبي حنيفة",
@@ -27709,8 +28429,8 @@
   },
   {
    "name": "t",
-   "books": 106,
-   "bytes": 144942785,
+   "books": 112,
+   "bytes": 150976495,
    "files": [
     {
      "title": "الطاعن فى الاحكام بطريق النقض والابرام وطلب اعادة ا ضا الم",
@@ -27747,6 +28467,30 @@
      "section": "علوم الفقه",
      "collection": "archive-ar-pd-part1",
      "path": "t/al-tadylat-alta-trat-ala-mjmwa-qwanyn-wlwah-alamwal-almqrra-08330.txt"
+    },
+    {
+     "title": "التأهيل الفقهي على مذهب الإمام الشافعي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 56393,
+     "bytes": 94532,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-tahyl-alfqhy-ala-mdhhb-alimam-alshafay-38241.txt"
+    },
+    {
+     "title": "التاج المنظوم من درر المنهاج المعلوم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 601959,
+     "bytes": 1056980,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-taj-almnzwm-mn-drr-almnhaj-almalwm-36976.txt"
     },
     {
      "title": "الطالع السعيد الجامع لاسماء الفضلاء والرواة بأعلى الصعيد",
@@ -28613,6 +29357,42 @@
      "path": "t/thlath-rsal-26923.txt"
     },
     {
+     "title": "تحليل النص الفقهي 02",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 729890,
+     "bytes": 1291264,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/thlyl-alns-alfqhy-02-35629.txt"
+    },
+    {
+     "title": "تحليل النص الفقهي - المجلد الأول",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 710695,
+     "bytes": 1255087,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/thlyl-alns-alfqhy-almjld-alawl-34454.txt"
+    },
+    {
+     "title": "تحليل النص الفقهي - المجلد الثاني",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 730632,
+     "bytes": 1292473,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/thlyl-alns-alfqhy-almjld-althany-35594.txt"
+    },
+    {
      "title": "تحرير اهل الله فى تفسير ما اهل به لغير الله",
      "author": "البدايونى، محمد حسين",
      "year": "1893",
@@ -28779,6 +29559,18 @@
      "section": "علوم الفقه",
      "collection": "archive-ar-pd-part2",
      "path": "t/tlkhys-alhqwq-almwdwaa-10148.txt"
+    },
+    {
+     "title": "تمام المنة في فقه الكتاب وصحيح السنة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 606602,
+     "bytes": 1043374,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tmam-almna-fy-fqh-alktab-wshyh-alsna-38265.txt"
     },
     {
      "title": "تمهيد القواعد",
@@ -29825,8 +30617,8 @@
   },
   {
    "name": "y",
-   "books": 8,
-   "bytes": 8994012,
+   "books": 9,
+   "bytes": 9963940,
    "files": [
     {
      "title": "اليلد الثالث عشر ANV,‏",
@@ -29901,6 +30693,18 @@
      "path": "y/ynabya-alahkam-fy-marfa-alhlal-walhram-20220.txt"
     },
     {
+     "title": "يسألونك",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 555581,
+     "bytes": 969928,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "y/ysalwnk-40605.txt"
+    },
+    {
      "title": "يشرها ( الجمع الحلي المري ) في دمشتى",
      "author": "شت ني اول كانون الثاني سنة 1 م الموافی ٣‏ ريع الثاني سنة irra‏ »",
      "year": "",
@@ -29928,8 +30732,8 @@
   },
   {
    "name": "z",
-   "books": 8,
-   "bytes": 4846700,
+   "books": 9,
+   "bytes": 4875065,
    "files": [
     {
      "title": "الزء الارل واللاني الملر التاسع عشر",
@@ -29954,6 +30758,18 @@
      "section": "علوم الفقه",
      "collection": "islamic-delta-part2",
      "path": "z/al-zn-fy-alslaa-wslaa-alahtyat-tq-20055.txt"
+    },
+    {
+     "title": "الزواج و أحكامه 02 كاملة 2025",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 16576,
+     "bytes": 28365,
+     "section": "fiqh",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "z/al-zwaj-w-ahkamh-02-kamla-2025-35361.txt"
     },
     {
      "title": "زبد ابن رسلان متن زبد ابن رسلان",
